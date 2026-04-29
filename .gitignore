@@ -1,0 +1,8 @@
+/models
+/embeddings
+.venv*
+.env
+*.pyc
+__pycache__
+.idea
+/analysis

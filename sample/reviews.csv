@@ -1,0 +1,9 @@
+,text
+1,This variable is named according to the server response key. I prefer to keep as it is.
+2,This function is used several times. Better to write this function in CommonUtils class
+3,Why this line is commented?
+4,Cherry-picked to devel/heartwise/2.4 branch
+5,please check if this code needs to be deleted or need to be added in a async block
+6,@test thank you
+7,Thanks for pointing it out. Changed here
+8,A mail is sent with log for this build. Alternatively (SRBD internal developer only) check the error log at:  http://107.109.211.61/rndhub/build_log.php?build_id=39843363&server=pkg
