@@ -10,7 +10,7 @@ This project automatically classifies code review comments into sentiment catego
 
 ## Relationship to Original Research
 
-This implementation builds upon the research presented in the original paper "[Measuring the effectiveness of code review comments in GitHub repositories: A machine learning approach](https://arxiv.org/pdf/2304.00001)" by Shadikur Rahman et al. The original paper analyzed 13,557 manually labeled code review comments from three open-source GitHub projects using seven traditional machine learning algorithms.
+This implementation builds upon the research presented in the original paper "[Measuring the effectiveness of code review comments in GitHub repositories: A machine learning approach](https://arxiv.org/abs/2508.16053)" by Shadikur Rahman et al. The original paper analyzed 13,557 manually labeled code review comments from three open-source GitHub projects using seven traditional machine learning algorithms.
 
 **🔬 Improvements Over Original Paper:**
 - **Enhanced Text Cleaning**: More robust preprocessing pipeline with additional regex patterns for URLs, emails, file paths, and special characters
@@ -241,7 +241,7 @@ The system automatically cleans input text using:
 
 ### Original Source
 - **Dataset Repository**: [https://github.com/sadirahman/Code-review-sentiment-analysis](https://github.com/sadirahman/Code-review-sentiment-analysis)
-- **Research Paper**: [https://arxiv.org/pdf/2304.00001](https://arxiv.org/pdf/2304.00001)
+- **Research Paper**: [https://arxiv.org/abs/2508.16053](https://arxiv.org/abs/2508.16053)
 
 ### Local Dataset Files
 The dataset is available in the `data/` folder:
